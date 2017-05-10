@@ -22,6 +22,8 @@ OS: Linux
 ![](https://github.com/Igor-Tukh/cplusplus/blob/master/example.png)
 
 Или так:
+
+
 ./indexfs -b /usr/lib index.db
 
 ./indexfs -s c index.db
