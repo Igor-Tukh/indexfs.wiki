@@ -24,6 +24,7 @@ OS: Linux
 Или так:
 
 
-`./indexfs -b /usr/lib index.db`
-`./indexfs -s c index.db`
+./indexfs -b /usr/lib index.db 
+
+./indexfs -s c index.db
 
