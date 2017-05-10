@@ -12,8 +12,10 @@
 
 OS: Linux
 
+Запустить make, затем:
+
 0. ./indexfs [-h|--help] - подсказка
-1. ./indexfs -b \<dirpath\> \<indexname\> - обойти директорию dirpath, построить поисковый индекс, сохранить как indexname
+1. ./indexfs -b \<dirpath\> \<indexname\> - обойти директорию dirpath, построить поисковый индекс, сохранить как indexname, indexname сохрнится в директории с проектом
 2. ./indexfs -s \<substring\> \<indexname\> - поиск по файлу indexname с параметром substring
 3. ./indexfs -sf \<substring\> \<indexname\> - поиск по файлу indexname с параметром substring, только файлы
 4. ./indexfs -sd \<substring\> \<indexname\> - поиск по файлу indexname с параметром substring, только директории
