@@ -11,6 +11,7 @@
 **Использование:**
 
 OS: Linux
+
 0. ./indexfs [-h|--help] - подсказка
 1. ./indexfs -b \<dirpath\> \<indexname\> - обойти директорию dirpath, построить поисковый индекс, сохранить как indexname
 2. ./indexfs -s \<substring\> \<indexname\> - поиск по файлу indexname с параметром substring
